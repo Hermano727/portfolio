@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Haruka — A Roblox RPG by Herman Hundsberger</title>
+    <meta
+      name="description"
+      content="From Wake Beach to the rapids, explore the world, creatures and magic of Haruka."
+    />
+    <meta name="theme-color" content="#102936" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23133745'/%3E%3Cpath fill='%23fffbee' d='M32 2 38 26 62 32 38 38 32 62 26 38 2 32 26 26Z'/%3E%3C/svg%3E"
+    />
+    <base href="/haruka/" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="title.woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="star" viewBox="0 0 64 64">
+        <path
+          d="M32 0 37 26 60 32 37 37 32 64 27 37 4 32 27 26Z"
+          fill="currentColor"
+        />
+        <path
+          d="m16 16 16 11 16-11-11 16 11 16-16-11-16 11 11-16Z"
+          fill="currentColor"
+        />
+        <circle
+          cx="32"
+          cy="32"
+          r="20"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.4"
+        />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path
+          d="M3 12h18m-7-7 7 7-7 7"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.4"
+        />
+      </symbol>
+      <symbol id="sun" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+        >
+          <circle cx="12" cy="12" r="4.5" />
+          <path
+            d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"
+          />
+        </g>
+      </symbol>
+      <symbol id="moon" viewBox="0 0 24 24">
+        <path
+          d="M20 15A9 9 0 0 1 9 4a9 9 0 1 0 11 11Z"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+        />
+      </symbol>
+    </svg>
+    <header>
+      <a class="brand" href="/" aria-label="Herman Hundsberger portfolio"
+        ><svg><use href="#star" /></svg>Herman Hundsberger</a
+      >
+      <button id="sound" aria-label="Oakhaven soundtrack" aria-pressed="false">
+        <span class="bars"><i></i><i></i><i></i><i></i><i></i></span
+        ><span>Sound off</span>
+      </button>
+      <button id="menu" aria-haspopup="dialog">Chapters <span></span></button>
+    </header>
+    <main>
+      <section id="wake" aria-label="Wake Beach">
+        <video
+          id="day"
+          class="scene"
+          muted
+          loop
+          playsinline
+          poster="beach.webp"
+          src="surf.mp4"
+          preload="metadata"
+        ></video>
+        <video
+          id="night"
+          class="scene"
+          muted
+          loop
+          playsinline
+          poster="moon.webp"
+          src="moon.mp4"
+          preload="none"
+        ></video>
+        <div class="hero">
+          <svg class="crest" viewBox="0 0 194 58" aria-hidden="true">
+            <g id="wing" fill="currentColor">
+              <path
+                d="M0 16Q30 20 61 29L78 40Q55 31 0 16M23 28Q53 31 73 42Q48 36 23 28M48 39Q62 40 83 47Q66 46 48 39"
+              />
+              <path
+                d="M74 25A24 24 0 0 1 91 6M78 26A20 20 0 0 1 91 10"
+                fill="none"
+                stroke="currentColor"
+              />
+            </g>
+            <use href="#wing" transform="translate(194 0) scale(-1 1)" />
+            <use href="#star" x="68" width="58" height="58" />
+          </svg>
+          <h1>Haruka</h1>
+          <p class="strap">A Roblox RPG</p>
+        </div>
+        <div class="lighting" role="group" aria-label="Wake Beach lighting">
+          <button aria-label="Daylight" aria-pressed="true">
+            <svg><use href="#sun" /></svg>
+          </button>
+          <button aria-label="Moonlight" aria-pressed="false">
+            <svg><use href="#moon" /></svg>
+          </button>
+        </div>
+      </section>
+      <section id="river">
+        <video
+          class="scene"
+          muted
+          playsinline
+          loop
+          preload="none"
+          poster="rapids.webp"
+          src="rapids.mp4"
+          aria-label="Whitewater curling around boulders in Wardenwood"
+        ></video>
+        <div class="caption">
+          <p>II &nbsp; / &nbsp; Water</p>
+          <h2>Rapids</h2>
+        </div>
+      </section>
+      <section id="land">
+        <img
+          class="scene"
+          src="wilds.webp"
+          alt="A road through the grasslands outside Oakhaven"
+          loading="lazy"
+        /><video
+          class="scene alternate"
+          muted
+          loop
+          playsinline
+          preload="none"
+          poster="woods.webp"
+          src="wardenwood.mp4"
+          aria-label="A breeze through the grass by Wardenwood Waystation"
+        ></video>
+        <div class="caption">
+          <p>III &nbsp; / &nbsp; The world</p>
+          <h2>Beginner's Region</h2>
+          <button id="trail" class="line">
+            Into Wardenwood <svg><use href="#arrow" /></svg>
+          </button>
+        </div>
+      </section>
+      <section id="bestiary" class="stage" aria-busy="true">
+        <img class="scene" src="oaks.webp" loading="lazy" alt="" />
+        <div class="caption">
+          <p>IV &nbsp; / &nbsp; Creatures</p>
+          <h2>Mossback</h2>
+          <div class="switch">
+            <button data-model="mossback" aria-pressed="true">Mossback</button>
+            <button data-model="wind" aria-pressed="false">Wind Slime</button>
+            <button data-model="gorger" aria-pressed="false">
+              Gear Gorger
+            </button>
+          </div>
+          <div id="moves" role="group" aria-label="Attacks"></div>
+        </div>
+        <div class="turn">
+          <svg><use href="#arrow" /></svg>Drag to rotate<svg>
+            <use href="#arrow" />
+          </svg>
+        </div>
+      </section>
+      <section id="wake-stone" class="stage" aria-busy="true">
+        <img class="scene" src="woods.webp" alt="" loading="lazy" />
+        <div class="caption">
+          <p>V &nbsp; / &nbsp; Magic</p>
+          <h2>Waystone</h2>
+          <button class="line" id="replay">Replay awakening</button>
+          <div class="community">Community <span>Coming soon</span></div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="location" aria-live="polite">
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.45"
+        >
+          <path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="2.7" /></svg
+        ><span>Wake Beach</span>
+      </div>
+      <button id="explore">
+        Scroll to explore<svg><use href="#arrow" /></svg>
+      </button>
+      <nav aria-label="Scenes">
+        <span id="count">01</span
+        ><progress value="1" max="5" aria-label="Chapter"></progress>05<button
+          aria-label="Previous scene"
+        >
+          <svg><use href="#arrow" /></svg></button
+        ><button aria-label="Next scene">
+          <svg><use href="#arrow" /></svg>
+        </button>
+      </nav>
+    </footer>
+    <dialog aria-label="Chapters">
+      <button id="close">Close &nbsp; ×</button>
+      <div></div>
+    </dialog>
+    <audio src="oakhaven.mp3" preload="none" loop></audio>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
