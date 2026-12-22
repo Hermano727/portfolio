@@ -1,35 +1,37 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next"
-import { Archivo, Geist, Geist_Mono, Space_Grotesk, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import { Providers } from "./providers";
 import "./globals.css";
 
-const archivo = Archivo({
+const archivo = localFont({
+  src: "./fonts/archivo.woff2",
   variable: "--font-archivo",
-  subsets: ["latin"],
-  weight: ["400", "600", "700", "800", "900"],
+  weight: "100 900",
 });
 
-const geistSans = Geist({
+const geistSans = localFont({
+  src: "./fonts/geist.woff2",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  weight: "100 900",
 });
 
-const geistMono = Geist_Mono({
+const geistMono = localFont({
+  src: "./fonts/geist-mono.woff2",
   variable: "--font-geist-mono",
-  subsets: ["latin"],
+  weight: "100 900",
 });
 
-const spaceGrotesk = Space_Grotesk({
+const spaceGrotesk = localFont({
+  src: "./fonts/space-grotesk.woff2",
   variable: "--font-space-grotesk",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: "300 700",
 });
 
-const manrope = Manrope({
+const manrope = localFont({
+  src: "./fonts/manrope.woff2",
   variable: "--font-manrope",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
+  weight: "200 800",
 });
 
 export const metadata: Metadata = {
