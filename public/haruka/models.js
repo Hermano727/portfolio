@@ -421,7 +421,7 @@ export async function prepare(motion) {
       subject.reset();
       const labels = {
         SwipeL: "Swipe",
-        BogSlam: "Bog slam",
+        BogSlam: "Slam",
         TongueLash: "Tongue lash",
         AirVolley: "Air volley",
         RockShot: "Rock shot",
